@@ -1,0 +1,6 @@
+id;parent_id;name;type;content
+1;;/;dir;
+2;1;docs;dir;
+3;1;notes.txt;file;SGVsbG8gZnJvbSBWRlMgLSBzdGVwIDMh
+4;2;todo.txt;file;Y29uZmlnX3ZhbHVlPXRydWUK
+5;2;report.pdf;file;UGRmIGNvbnRlbnQ=

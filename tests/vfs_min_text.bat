@@ -1,0 +1,1 @@
+python ../src/app.py --vfs ../VFS/vfs_min.csv --script vfs_test.txt

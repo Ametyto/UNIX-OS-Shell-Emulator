@@ -1,0 +1,12 @@
+help
+echo 何か好き？
+testing
+cd kawaii owo
+help help help help
+echo $USER $HOSTNAME
+$HOME
+cd $HOME
+conf-dump
+conf-dump dump
+vfs-info
+vfs-info かわいい

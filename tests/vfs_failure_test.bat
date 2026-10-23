@@ -1,0 +1,1 @@
+python ../src/app.py --vfs ../fail/vfs.csv --script vfs_test.txt

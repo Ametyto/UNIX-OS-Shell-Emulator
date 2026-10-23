@@ -1,0 +1,3 @@
+id;parent_id;name;type;content
+1;;/;dir;
+2;1;hello.txt;file;SGVsbG8gZnJvbSBWRlMgLSBzdGVwIDMh
