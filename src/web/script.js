@@ -8,12 +8,13 @@ window.addEventListener('DOMContentLoaded', async () => {
     document.title = "Эмулятор — [" + user + "]";
     document.getElementById('prompt').textContent = user+":~$ ";
     console.log("start_script");
-    start_script(user);
+    startScript(user);
 });
 
-async function start_script(user){
+async function startScript(user){
     const printResult = await eel.run_start_script()();
-    if (printResult.length < 2){
+    const availableLength = 2;
+    if (printResult.length < availableLength){
         return;
     }
     for (let i = 0; i < printResult.length; i+=2){
