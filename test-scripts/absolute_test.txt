@@ -1,10 +1,11 @@
 help
-echo 何か好き？
-testing
-cd kawaii owo
+help help
 help help help help
+echo 何か好き？
 echo $USER $HOSTNAME
+testing
 $HOME
+cd kawaii owo
 cd $HOME
 conf-dump
 conf-dump dump

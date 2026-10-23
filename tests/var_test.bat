@@ -1,1 +1,1 @@
-python ../src/app.py --vfs ../VFS/vfs.csv --script var_test.txt
+python ../src/app.py --vfs ../VFS/vfs.csv --script ../test-scripts/var_test.txt

@@ -1,1 +1,1 @@
-python ../src/app.py --vfs ../VFS/vfs.csv --script absolute_test.txt
+python ../src/app.py --vfs ../VFS/vfs.csv --script ../test-scripts/absolute_test.txt
