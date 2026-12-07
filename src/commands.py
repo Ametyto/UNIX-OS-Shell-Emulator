@@ -32,6 +32,11 @@ def cmd_vfs_info(command, args):
         return errors["args_not_provided"](command)
     return f"VFS Name: {vfs.vfs_name}\nSHA-256: {vfs.vfs_hash}"
 
+def cmd_cd(command, args):
+    if len(args)>1:
+        return errors["too_many_args"]
+    vfs.resolve_path()
+
 def cmd_exit(command, args):
     if len(args)>0:
         return errors["args_not_provided"](command)
